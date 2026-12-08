@@ -1,0 +1,20 @@
+{
+  "name": "@hisearch/analyzer",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hisearch/shared": "*",
+    "kuromoji": "0.1.2"
+  },
+  "devDependencies": {
+    "@types/kuromoji": "0.1.3"
+  }
+}

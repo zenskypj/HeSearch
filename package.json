@@ -1,0 +1,24 @@
+{
+  "name": "hisearch-core",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "private": true,
+  "workspaces": [
+    "packages/analyzer",
+    "packages/parser",
+    "packages/ranker",
+    "packages/shared"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.4",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.test.json && npm run typecheck --workspaces",
+    "test": "tsx --test tests/core.test.ts"
+  }
+}
